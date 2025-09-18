@@ -89,12 +89,11 @@ body {
 
 @media (max-width: 700px) {
     .container {
-        width: 90%;
-        margin-top: 50px;
+        margin: 10px auto;
+        width: 350px;
     }
 
     .full img {
-        width: 100%;
-        height: auto;
+        width: 94%;
     }
 } 
